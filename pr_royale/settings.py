@@ -86,6 +86,7 @@ if FORCE_SQLITE:
         }
     }
     print_info("🔒 SQLite forced via environment variable")
+
 else:
     try:
         DATABASE_URI = config("DATABASE_URL")
