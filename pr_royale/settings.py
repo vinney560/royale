@@ -136,6 +136,7 @@ else:
         }
         print_warning(f"⚠️  Falling back to SQLite: {str(e)}")
 
+
 # Session && Cache
 SESSION_ENGINE = 'django.contrib.sessions.backends.cache'
 CACHES = {
